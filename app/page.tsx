@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 const profileImage =
-  "https://instagram.fcai21-3.fna.fbcdn.net/v/t51.82787-19/868349552_17979272028136701_7109446824108885878_n.jpg?_nc_cat=100&ig_cache_key=GHD2wTP9pI56DeA-AHYHihQ41KlibmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=ZRQbOZneUsoQ7kNvwFGxghH&_nc_oc=Adqb2soAfzsvNIgeVaDps8I-7ie1SsYhP07RpcvUZHySgDwx5NxoODIrjFrVB_O_sHU&_nc_zt=24&_nc_ht=instagram.fcai21-3.fna&_nc_gid=v_KH3U6CVw-64PGXkSQ9uQ&_nc_ss=7b6a8&oh=00_AQTFIdJBrKMRIqYvG8ZpS-mwllutGl769j9-uUMeS_HjgA&oe=6AE81EFA";
+  "https://instagram.fcai20-6.fna.fbcdn.net/v/t51.82787-19/868349552_17979272028136701_7109446824108885878_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GHD2wTP9pI56DeA-AHYHihQ41KlibmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=T7w1q8Tiv7cQ7kNvwFgagBu&_nc_oc=AdrDor1qBjACDzJooi4HQ5pyj9c4cv-HmcMxKE4QcVsjpnfCIo6ObPV0odyOk3LntUo&_nc_zt=24&_nc_ht=instagram.fcai20-6.fna&_nc_gid=0-DvbxaJa_CA6__B89II4Q&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU7ykDYiiHmBOgYmpPqunTw0jdm9vz_Jr5JIIP5h8C7Og&oe=6B2107BA";
 const projects = [
   {
     number: "01",
